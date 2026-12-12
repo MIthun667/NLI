@@ -1,0 +1,8 @@
+base_config: ../base_xnli.yaml
+experiment:
+  track: ablations
+  name: xnli_wo_reasoning_router
+model:
+  uniform_expert_average: true
+  router:
+    enabled: false

@@ -1,0 +1,7 @@
+base_config: ../base_csqa.yaml
+experiment:
+  track: ablations
+  name: csqa_top1_router
+model:
+  router:
+    top_k: 1

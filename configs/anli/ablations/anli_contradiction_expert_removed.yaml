@@ -1,0 +1,11 @@
+base_config: ../base_anli.yaml
+experiment:
+  track: ablations
+  name: anli_contradiction_expert_removed
+model:
+  experts:
+    - name: entailment_expert
+    - name: commonsense_expert
+    - name: semantic_alignment_expert
+    - name: lexical_ambiguity_expert
+    - name: low_resource_transfer_expert

@@ -1,0 +1,9 @@
+base_config: ../base_xnli.yaml
+experiment:
+  track: ablations
+  name: xnli_language_only_router
+model:
+  router:
+    use_language_embedding: true
+    use_task_embedding: false
+    use_reasoning_features: false

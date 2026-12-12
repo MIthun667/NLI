@@ -1,0 +1,7 @@
+base_config: ../base_xnli.yaml
+experiment:
+  track: ablations
+  name: xnli_top2_router
+model:
+  router:
+    top_k: 2

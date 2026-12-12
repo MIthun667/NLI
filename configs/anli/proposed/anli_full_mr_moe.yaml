@@ -1,0 +1,4 @@
+base_config: ../base_anli.yaml
+experiment:
+  track: proposed
+  name: anli_full_mr_moe

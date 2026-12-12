@@ -1,0 +1,7 @@
+base_config: ../base_anli.yaml
+experiment:
+  track: ablations
+  name: anli_top2_router
+model:
+  router:
+    top_k: 2

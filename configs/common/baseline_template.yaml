@@ -1,0 +1,7 @@
+base_config: runtime_defaults.yaml
+model:
+  architecture: baseline
+  encoder_name: xlm-roberta-base
+  hidden_dropout: 0.1
+task:
+  num_labels: 3

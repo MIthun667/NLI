@@ -1,0 +1,26 @@
+base_config: runtime_defaults.yaml
+model:
+  architecture: mr_moe
+  encoder_name: xlm-roberta-base
+  hidden_dropout: 0.1
+  use_moe: true
+  uniform_expert_average: false
+  expert_hidden_size: 1024
+  reasoning_features_dim: 4
+  adversarial_noise_std: 0.02
+  experts:
+    - name: entailment_expert
+    - name: contradiction_expert
+    - name: commonsense_expert
+    - name: semantic_alignment_expert
+    - name: lexical_ambiguity_expert
+    - name: low_resource_transfer_expert
+  router:
+    enabled: true
+    top_k: 2
+    use_language_embedding: true
+    use_task_embedding: true
+    use_reasoning_features: true
+    language_embedding_dim: 32
+    task_embedding_dim: 16
+    max_languages: 32

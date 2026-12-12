@@ -1,0 +1,6 @@
+base_config: ../base_anli.yaml
+experiment:
+  track: ablations
+  name: anli_wo_load_balance
+losses:
+  lambda_bal: 0.0

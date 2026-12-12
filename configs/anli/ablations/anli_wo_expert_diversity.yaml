@@ -1,0 +1,6 @@
+base_config: ../base_anli.yaml
+experiment:
+  track: ablations
+  name: anli_wo_expert_diversity
+losses:
+  lambda_div: 0.0

@@ -1,0 +1,5 @@
+base_config: anli_xlmr_base.yaml
+experiment:
+  name: anli_xlmr_large
+model:
+  encoder_name: xlm-roberta-large

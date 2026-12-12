@@ -1,0 +1,5 @@
+base_config: xnli_xlmr_base.yaml
+experiment:
+  name: xnli_mbert
+model:
+  encoder_name: bert-base-multilingual-cased

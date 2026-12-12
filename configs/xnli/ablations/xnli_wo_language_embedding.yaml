@@ -1,0 +1,7 @@
+base_config: ../base_xnli.yaml
+experiment:
+  track: ablations
+  name: xnli_wo_language_embedding
+model:
+  router:
+    use_language_embedding: false

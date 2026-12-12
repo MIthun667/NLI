@@ -1,0 +1,11 @@
+base_config: ../base_csqa.yaml
+experiment:
+  track: ablations
+  name: csqa_wo_commonsense_expert
+model:
+  experts:
+    - name: entailment_expert
+    - name: contradiction_expert
+    - name: semantic_alignment_expert
+    - name: lexical_ambiguity_expert
+    - name: low_resource_transfer_expert

@@ -1,0 +1,5 @@
+base_config: csqa_xlmr_base.yaml
+experiment:
+  name: csqa_mbert
+model:
+  encoder_name: bert-base-multilingual-cased

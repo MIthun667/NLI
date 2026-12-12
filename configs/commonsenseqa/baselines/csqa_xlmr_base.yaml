@@ -1,0 +1,24 @@
+base_config: ../../common/baseline_template.yaml
+experiment:
+  dataset_group: commonsenseqa
+  track: baselines
+  name: csqa_xlmr_base
+task:
+  mode: commonsenseqa
+  num_labels: 5
+model:
+  encoder_name: xlm-roberta-base
+data:
+  source: huggingface
+  hf_dataset_name: tau/commonsense_qa
+  hf_dataset_config: default
+  hf_splits:
+    train:
+      - train
+    validation:
+      - validation
+    test:
+      - validation
+  train_path: data/commonsenseqa/train.jsonl
+  validation_path: data/commonsenseqa/validation.jsonl
+  test_path: data/commonsenseqa/test.jsonl

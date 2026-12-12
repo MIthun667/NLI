@@ -1,0 +1,30 @@
+base_config: ../../common/baseline_template.yaml
+experiment:
+  dataset_group: anli
+  track: baselines
+  name: anli_xlmr_base
+task:
+  mode: anli
+  num_labels: 3
+model:
+  encoder_name: xlm-roberta-base
+data:
+  source: huggingface
+  hf_dataset_name: anli
+  hf_dataset_config: plain_text
+  hf_splits:
+    train:
+      - train_r1
+      - train_r2
+      - train_r3
+    validation:
+      - dev_r1
+      - dev_r2
+      - dev_r3
+    test:
+      - test_r1
+      - test_r2
+      - test_r3
+  train_path: data/anli/train.jsonl
+  validation_path: data/anli/validation.jsonl
+  test_path: data/anli/test.jsonl

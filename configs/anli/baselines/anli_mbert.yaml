@@ -1,0 +1,5 @@
+base_config: anli_xlmr_base.yaml
+experiment:
+  name: anli_mbert
+model:
+  encoder_name: bert-base-multilingual-cased

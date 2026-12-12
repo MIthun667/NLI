@@ -1,0 +1,9 @@
+base_config: ../base_xnli.yaml
+experiment:
+  track: ablations
+  name: xnli_shared_expert_only
+model:
+  experts:
+    - name: shared_expert
+  router:
+    enabled: false

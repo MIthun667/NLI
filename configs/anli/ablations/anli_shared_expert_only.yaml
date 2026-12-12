@@ -1,0 +1,9 @@
+base_config: ../base_anli.yaml
+experiment:
+  track: ablations
+  name: anli_shared_expert_only
+model:
+  experts:
+    - name: shared_expert
+  router:
+    enabled: false

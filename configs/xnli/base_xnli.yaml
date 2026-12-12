@@ -1,0 +1,19 @@
+base_config: ../common/mr_moe_template.yaml
+experiment:
+  dataset_group: xnli
+task:
+  mode: xnli
+  num_labels: 3
+data:
+  source: huggingface
+  hf_dataset_name: xnli
+  hf_dataset_config: all_languages
+  languages:
+    - all
+  train_path: data/xnli/train.jsonl
+  validation_path: data/xnli/validation.jsonl
+  test_path: data/xnli/test.jsonl
+losses:
+  lambda_div: 0.05
+  lambda_bal: 0.05
+  lambda_ent: 0.01

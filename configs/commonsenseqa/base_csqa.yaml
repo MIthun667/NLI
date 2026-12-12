@@ -1,0 +1,24 @@
+base_config: ../common/mr_moe_template.yaml
+experiment:
+  dataset_group: commonsenseqa
+task:
+  mode: commonsenseqa
+  num_labels: 5
+data:
+  source: huggingface
+  hf_dataset_name: tau/commonsense_qa
+  hf_dataset_config: default
+  hf_splits:
+    train:
+      - train
+    validation:
+      - validation
+    test:
+      - validation
+  train_path: data/commonsenseqa/train.jsonl
+  validation_path: data/commonsenseqa/validation.jsonl
+  test_path: data/commonsenseqa/test.jsonl
+losses:
+  lambda_div: 0.05
+  lambda_bal: 0.05
+  lambda_ent: 0.01

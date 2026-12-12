@@ -1,0 +1,8 @@
+base_config: ../base_csqa.yaml
+experiment:
+  track: ablations
+  name: csqa_wo_reasoning_router
+model:
+  uniform_expert_average: true
+  router:
+    enabled: false

@@ -1,0 +1,4 @@
+base_config: ../base_xnli.yaml
+experiment:
+  track: proposed
+  name: xnli_full_mr_moe

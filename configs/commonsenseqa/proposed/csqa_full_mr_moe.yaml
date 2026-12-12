@@ -1,0 +1,4 @@
+base_config: ../base_csqa.yaml
+experiment:
+  track: proposed
+  name: csqa_full_mr_moe

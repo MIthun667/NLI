@@ -1,0 +1,33 @@
+experiment:
+  output_root: outputs/experiments
+training:
+  batch_size: 2
+  gradient_accumulation_steps: 1
+  max_length: 128
+  learning_rate: 2.0e-5
+  epochs: 3
+  patience: 2
+  seed: 42
+  fp16: false
+  sample_limits:
+    train: null
+    validation: null
+    test: null
+data:
+  source: huggingface
+  hf_dataset_name: null
+  hf_dataset_config: null
+  hf_splits: {}
+  languages:
+    - all
+  train_path: data/replace_me_train.jsonl
+  validation_path: data/replace_me_validation.jsonl
+  test_path: data/replace_me_test.jsonl
+  synthetic_data: false
+losses:
+  lambda_div: 0.0
+  lambda_bal: 0.0
+  lambda_ent: 0.0
+  lambda_sparse: 0.0
+  lambda_contrast: 0.0
+  lambda_adv_consistency: 0.0
